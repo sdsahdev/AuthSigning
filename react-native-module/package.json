@@ -1,0 +1,26 @@
+{
+  "name": "react-native-google-signin-sdk",
+  "version": "1.0.0",
+  "description": "React Native module for Google + Facebook Sign-In SDK (Android)",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react-native",
+    "google-signin",
+    "facebook-login",
+    "facebook-signin",
+    "authentication",
+    "android"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "react-native": ">=0.60.0"
+  },
+  "devDependencies": {
+    "@types/react-native": "^0.72.0",
+    "typescript": "^5.0.0"
+  }
+}

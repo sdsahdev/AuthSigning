@@ -1,0 +1,88 @@
+buildscript {
+    ext {
+        buildToolsVersion = "34.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 36
+        targetSdkVersion = 36
+        kotlinVersion = "2.0.21"
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle:8.1.0")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlinVersion")
+    }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+
+android {
+    compileSdkVersion rootProject.ext.compileSdkVersion
+    namespace "com.signingauth.reactnative"
+
+    defaultConfig {
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    kotlinOptions {
+        jvmTarget = "11"
+    }
+}
+
+repositories {
+    mavenLocal()
+    maven {
+        url("$rootDir/../node_modules/react-native/android")
+    }
+    maven {
+        url("$rootDir/../node_modules/jsc-android/dist")
+    }
+    google()
+    mavenCentral()
+    
+    // Add JitPack repository for published SDK
+    maven { url = uri("https://jitpack.io") }
+}
+
+dependencies {
+    implementation("com.facebook.react:react-native:+")
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:$kotlinVersion")
+    
+    // Option 1: Use JitPack (recommended - replace YOUR_USERNAME with your GitHub username)
+    // implementation("com.github.YOUR_USERNAME:AuthSigning:v1.0.0")
+    // Or use module-specific version:
+    // implementation("com.github.YOUR_USERNAME:AuthSigning:googlesignin-sdk-v1.0.0")
+    
+    // Option 2: Use local AAR file (for development/testing)
+    implementation(name: 'googlesignin-sdk-release', ext: 'aar')
+    
+    // Google Sign-In dependencies (these should be included in your AAR, but add if needed)
+    implementation("com.google.android.gms:play-services-auth:21.2.0")
+
+    // Facebook Sign-In SDK AAR
+    implementation(name: 'facebook-sdk-release', ext: 'aar')
+
+    // Facebook Sign-In dependencies (AAR via flatDir does not pull transitive deps)
+    implementation("com.facebook.android:facebook-login:16.3.0")
+}
+
+
+
+
+
+

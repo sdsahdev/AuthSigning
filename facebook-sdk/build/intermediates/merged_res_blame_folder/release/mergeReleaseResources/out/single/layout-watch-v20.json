@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/layout-watch-v20/abc_alert_dialog_title_material.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/layout-watch-v20/abc_alert_dialog_title_material.xml"
+    }
+]

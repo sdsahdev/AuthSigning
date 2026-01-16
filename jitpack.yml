@@ -1,0 +1,16 @@
+# JitPack build configuration
+# This tells JitPack how to build your project
+
+jdk:
+  - openjdk11
+
+before_install:
+  - echo "Starting build for AuthSigning SDK"
+
+# Build the googlesignin-sdk module
+install:
+  - ./gradlew :googlesignin-sdk:install
+
+# Optional: Also build facebook-sdk if needed
+# install:
+#   - ./gradlew :googlesignin-sdk:install :facebook-sdk:install

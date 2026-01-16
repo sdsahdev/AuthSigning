@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.signingauth.googlesignin.googlesignin-sdk-release-21:/drawable-v21/notification_action_background.xml",
+        "source": "com.signingauth.googlesignin.googlesignin-sdk-core-1.17.0-3:/drawable-v21/notification_action_background.xml"
+    }
+]

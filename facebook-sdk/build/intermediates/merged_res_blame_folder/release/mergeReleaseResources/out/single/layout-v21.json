@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/layout-v21/notification_action_tombstone.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-core-1.17.0-3:/layout-v21/notification_action_tombstone.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/layout-v21/notification_template_custom_big.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-core-1.17.0-3:/layout-v21/notification_template_custom_big.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/layout-v21/notification_template_icon_group.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-core-1.17.0-3:/layout-v21/notification_template_icon_group.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/layout-v21/notification_action.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-core-1.17.0-3:/layout-v21/notification_action.xml"
+    }
+]

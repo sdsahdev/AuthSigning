@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_hint_foreground_material_light.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_hint_foreground_material_light.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_background_cache_hint_selector_material_dark.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_background_cache_hint_selector_material_dark.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_primary_text_disable_only_material_dark.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_primary_text_disable_only_material_dark.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/switch_thumb_material_light.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/switch_thumb_material_light.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_background_cache_hint_selector_material_light.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_background_cache_hint_selector_material_light.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_secondary_text_material_light.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_secondary_text_material_light.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_hint_foreground_material_dark.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_hint_foreground_material_dark.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_primary_text_disable_only_material_light.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_primary_text_disable_only_material_light.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/com_facebook_button_text_color.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-facebook-common-16.3.0-16:/color/com_facebook_button_text_color.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_search_url_text.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_search_url_text.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_primary_text_material_light.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_primary_text_material_light.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_primary_text_material_dark.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_primary_text_material_dark.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/switch_thumb_material_dark.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/switch_thumb_material_dark.xml"
+    },
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/color/abc_secondary_text_material_dark.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/color/abc_secondary_text_material_dark.xml"
+    }
+]

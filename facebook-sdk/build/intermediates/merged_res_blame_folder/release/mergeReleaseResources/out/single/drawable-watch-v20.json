@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.signingauth.facebook.facebook-sdk-release-26:/drawable-watch-v20/abc_dialog_material_background.xml",
+        "source": "com.signingauth.facebook.facebook-sdk-appcompat-1.1.0-10:/drawable-watch-v20/abc_dialog_material_background.xml"
+    }
+]
