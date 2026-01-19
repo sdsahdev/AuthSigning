@@ -9,4 +9,5 @@ before_install:
 
 # Build the googlesignin-sdk module
 install:
-  - ./gradlew :googlesignin-sdk:install
+    - ./gradlew :googlesignin-sdk:assembleRelease
+
