@@ -239,8 +239,9 @@ yarn add ./react-native-google-signin-sdk
 **Update `android/settings.gradle`:**
 
 ```gradle
-include ':react-native-google-signin-sdk'
-project(':react-native-google-signin-sdk').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-google-signin-sdk/android')
+include ':react-native-auth-module'
+project(':react-native-auth-module').projectDir = new File(rootProject.projectDir, '../react-native-auth-module/android')
+
 ```
 
 **Update `android/app/build.gradle`:**
@@ -250,7 +251,8 @@ Add to `dependencies`:
 ```gradle
 dependencies {
     // ... existing dependencies
-    implementation project(':react-native-google-signin-sdk')
+    implementation project(':react-native-auth-module')
+
 }
 ```
 
